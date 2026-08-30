@@ -2,7 +2,9 @@
   "name": "fmc-example-contribution-widget",
   "version": "0.1.0",
   "private": true,
-  "scripts": { "build": "tsc --noEmit" },
+  "scripts": {
+    "build": "node init && tsc --noEmit"
+  },
   "peerDependencies": {
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

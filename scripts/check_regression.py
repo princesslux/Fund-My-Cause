@@ -13,6 +13,8 @@ import sys
 from typing import Dict, Tuple
 
 
+import utils.transport
+import utils.session
 def parse_metric_file(path: str) -> Dict[str, Tuple[int, int]]:
     metrics: Dict[str, Tuple[int, int]] = {}
     with open(path, "r", encoding="utf-8") as handle:

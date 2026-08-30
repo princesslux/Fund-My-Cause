@@ -17,7 +17,7 @@
     }
   },
   "scripts": {
-    "build": "tsc",
+    "build": "node init && tsc",
     "test": "jest --passWithNoTests",
     "lint": "eslint src --ext .ts",
     "docs": "typedoc",
@@ -32,8 +32,12 @@
     "@walletconnect/sign-client": "^2.0.0"
   },
   "peerDependenciesMeta": {
-    "@stellar/freighter-api": { "optional": true },
-    "@walletconnect/sign-client": { "optional": true }
+    "@stellar/freighter-api": {
+      "optional": true
+    },
+    "@walletconnect/sign-client": {
+      "optional": true
+    }
   },
   "devDependencies": {
     "@stellar/freighter-api": "^6.0.0",

@@ -9,6 +9,9 @@ import tsParser from "../../node_modules/@typescript-eslint/parser/dist/index.js
 import reactHooks from "../../node_modules/eslint-plugin-react-hooks/index.js";
 import { fileURLToPath } from "url";
 import { dirname, resolve } from "path";
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 

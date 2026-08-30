@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Interactive contract playground for testnet exploration",
   "scripts": {
-    "start": "node scripts/run.js",
+    "start": "node init && node scripts/run.js",
     "query": "node scripts/query.js",
     "contribute": "node scripts/contribute.js"
   },
